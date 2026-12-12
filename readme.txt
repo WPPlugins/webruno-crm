@@ -4,7 +4,7 @@ Tags: ai-agent, chatbot, crm, woocommerce, mcp
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.5.0
+Stable tag: 1.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -120,6 +120,9 @@ This plugin connects to your chosen Webruno domain (webruno.com, webruno.ir, or 
 
 == Upgrade Notice ==
 
+= 1.6.0 =
+The Hire AI Agents page now introduces Mani, the Webruno AI site manager. Information only.
+
 = 1.5.0 =
 New: an information page about the optional Webruno AI agents (early access). No settings change.
 
@@ -139,6 +142,9 @@ Security fix: content returned to AI assistants is now sanitised.
 New: connect an AI assistant to your site through MCP. Both access switches are off by default after updating.
 
 == Changelog ==
+
+= 1.6.0 =
+* The Hire AI Agents page now introduces Mani, the Webruno AI site manager that builds a site from zero to launch (sections, posts, products, SEO check). Information only; nothing is locked and no data is sent.
 
 = 1.5.0 =
 * New: "Hire AI Agents" page with information about the optional, external Webruno AI agents (early access). It only links to Webruno; no data is sent and nothing in the plugin is locked
