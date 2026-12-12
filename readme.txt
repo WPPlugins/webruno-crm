@@ -1,18 +1,28 @@
-=== Webruno CRM ===
+=== AI Chatbot, CRM & Automation for WooCommerce – Webruno ===
 Contributors: glboy
-Tags: ai-agent, chatbot, crm, woocommerce, mcp
+Tags: ai-chatbot, crm, automation, woocommerce, mcp
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.0
+Stable tag: 1.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free AI support agent with your own key (Gemini, OpenAI, GapGPT, OpenRouter), AI site management through MCP, and CRM sync with Webruno.
+Free AI chatbot for WooCommerce, plus CRM and workflow automation with Webruno. Manage your site from Claude or ChatGPT through MCP.
 
 == Description ==
 
-Webruno CRM puts AI agents to work on your WordPress site. The plugin is free and none of its features are locked.
+Webruno CRM adds an AI chatbot, AI agents, CRM and workflow automation to your WordPress site and WooCommerce store:
+
+* **AI chatbot for customer support** that answers visitors from your pages, posts and products (live in minutes with your own Gemini or OpenAI key).
+* **WordPress MCP server access**: manage your site from Claude, ChatGPT, Claude Code or Cursor.
+* **AI page builder help** for the block editor (Gutenberg) and Elementor, and an AI content assistant for posts, SEO text and products.
+* **CRM for leads and WooCommerce orders**, with Contact Form 7 and WPForms.
+* **Workflow automation** in your Webruno account: build workflows, tasks and sales pipelines around your CRM (some features need a paid plan).
+
+The plugin is free and none of its features are locked; the services that need a paid Webruno plan are listed below.
+
+فارسی: چت بات هوش مصنوعی و پشتیبان آنلاین برای وردپرس و ووکامرس، مدیریت سایت با هوش مصنوعی (MCP)، ساخت برگه با گوتنبرگ و المنتور ، CRM و اتوماسیون گردش کار (workflow) وبرانو.
 
 = 1. Support Agent: a free AI chat for your visitors =
 
@@ -74,6 +84,15 @@ What the AI can do (only after you switch editing on): create drafts and edit po
 
 == Frequently Asked Questions ==
 
+= Can I add an AI chatbot to WooCommerce for free? =
+Yes. The chat widget is free and uses your own AI key, so you pay only your AI provider (if it charges). It answers about your products and can check an order after the visitor gives the order number and billing email.
+
+= Can Claude or ChatGPT edit my WordPress site? =
+Yes, through MCP, if you connect a Webruno account and switch editing on. It is free for a 14-day trial, then needs a paid Webruno plan.
+
+= Does the AI work with Elementor? =
+The AI assistant can add ready-made sections as drafts in Elementor or in the block editor. Elementor has to be active for the Elementor option.
+
 = Do I need a Webruno account? =
 Not for the Support Agent chat: it works with only your own AI key. A free Webruno account is needed for CRM sync, the full CRM panel and MCP site management.
 
@@ -121,6 +140,9 @@ This plugin connects to your chosen Webruno domain (webruno.com, webruno.ir, or 
 
 == Upgrade Notice ==
 
+= 1.8.0 =
+Adds Elementor support for AI-built page sections.
+
 = 1.7.0 =
 Adds the Mani (AI) chat page. Nothing is sent until you write a message.
 
@@ -146,6 +168,10 @@ Security fix: content returned to AI assistants is now sanitised.
 New: connect an AI assistant to your site through MCP. Both access switches are off by default after updating.
 
 == Changelog ==
+
+= 1.8.0 =
+* New plugin name and description: AI Chatbot, CRM & Automation.
+* AI assistant: add ready-made page sections in the block editor or in Elementor (when Elementor is active), with undo.
 
 = 1.7.0 =
 * New: Mani (AI) page in the WordPress admin. Chat with the Webruno AI site manager: it writes pages and posts as drafts, edits step by step and checks SEO. Publishing or changing a live page waits for your approval. Needs a connected Webruno account and "read" / "edit content" switched on.
